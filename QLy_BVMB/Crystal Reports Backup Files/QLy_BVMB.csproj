@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C71C90F9-408A-4369-B240-5BCF1E34CCB0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QLy_BVMB</RootNamespace>
+    <AssemblyName>QLy_BVMB</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <!-- Crystal Reports 9 (Visual Studio 2003/2005 built-in) -->
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=9.1.5000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=9.1.5000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=9.1.5000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportAppServer.Controllers, Version=9.1.5000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FrmBanVe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBanVe.Designer.cs">
+      <DependentUpon>FrmBanVe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBaoCaoGheTrong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBaoCaoGheTrong.Designer.cs">
+      <DependentUpon>FrmBaoCaoGheTrong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBaoCaoKhachVip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBaoCaoKhachVip.Designer.cs">
+      <DependentUpon>FrmBaoCaoKhachVip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBCDoanhThuVe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBCDoanhThuVe.Designer.cs">
+      <DependentUpon>FrmBCDoanhThuVe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBCVeBanNgay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBCVeBanNgay.Designer.cs">
+      <DependentUpon>FrmBCVeBanNgay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmChuyenBay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChuyenBay.Designer.cs">
+      <DependentUpon>FrmChuyenBay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDangNhap.Designer.cs">
+      <DependentUpon>FrmDangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDoiMK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDoiMK.Designer.cs">
+      <DependentUpon>FrmDoiMK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGhe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGhe.Designer.cs">
+      <DependentUpon>FrmGhe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGiaVe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGiaVe.Designer.cs">
+      <DependentUpon>FrmGiaVe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmHanhKhach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHanhKhach.Designer.cs">
+      <DependentUpon>FrmHanhKhach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmHanhLy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHanhLy.Designer.cs">
+      <DependentUpon>FrmHanhLy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmHuyVe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHuyVe.Designer.cs">
+      <DependentUpon>FrmHuyVe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmShell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmShell.Designer.cs">
+      <DependentUpon>FrmShell.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMain.Designer.cs">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMayBay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMayBay.Designer.cs">
+      <DependentUpon>FrmMayBay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSanBay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSanBay.Designer.cs">
+      <DependentUpon>FrmSanBay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThanhToan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThanhToan.Designer.cs">
+      <DependentUpon>FrmThanhToan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmTimKiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTimKiem.Designer.cs">
+      <DependentUpon>FrmTimKiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmVeChuyenBay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmVeChuyenBay.Designer.cs">
+      <DependentUpon>FrmVeChuyenBay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmXemHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmXemHoaDon.Designer.cs">
+      <DependentUpon>FrmXemHoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBaoCaoCrystal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBaoCaoCrystal.Designer.cs">
+      <DependentUpon>FrmBaoCaoCrystal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KETNOI_CSDL.cs" />
+    <Compile Include="UITheme.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FrmBanVe.resx">
+      <DependentUpon>FrmBanVe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBaoCaoGheTrong.resx">
+      <DependentUpon>FrmBaoCaoGheTrong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBaoCaoKhachVip.resx">
+      <DependentUpon>FrmBaoCaoKhachVip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBCDoanhThuVe.resx">
+      <DependentUpon>FrmBCDoanhThuVe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBCVeBanNgay.resx">
+      <DependentUpon>FrmBCVeBanNgay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChuyenBay.resx">
+      <DependentUpon>FrmChuyenBay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDangNhap.resx">
+      <DependentUpon>FrmDangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGhe.resx">
+      <DependentUpon>FrmGhe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmGiaVe.resx">
+      <DependentUpon>FrmGiaVe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHanhLy.resx">
+      <DependentUpon>FrmHanhLy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmShell.resx">
+      <DependentUpon>FrmShell.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMain.resx">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMayBay.resx">
+      <DependentUpon>FrmMayBay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSanBay.resx">
+      <DependentUpon>FrmSanBay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmVeChuyenBay.resx">
+      <DependentUpon>FrmVeChuyenBay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Reports\RptHoaDon.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Reports\RptBaoCaoDoanhThu.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Reports\RptBCVeBanNgay.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Reports\RptBaoCaoKhachVip.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Reports\RptBaoCaoGheTrong.rpt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

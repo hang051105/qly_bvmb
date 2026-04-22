@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|e:\\qly_bvmb_shell_final\\project_improved\\qly_bvmb\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|solutionrelative:frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|e:\\qly_bvmb_shell_final\\project_improved\\qly_bvmb\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|e:\\qly_bvmb_shell_final\\project_improved\\qly_bvmb\\frmxemhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|solutionrelative:frmxemhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|e:\\qly_bvmb_shell_final\\project_improved\\qly_bvmb\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|e:\\qly_bvmb_shell_final\\project_improved\\qly_bvmb\\frmbanve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|solutionrelative:frmbanve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|e:\\qly_bvmb_shell_final\\project_improved\\qly_bvmb\\frmbaocaoghetrong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|solutionrelative:frmbaocaoghetrong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|e:\\qly_bvmb_shell_final\\project_improved\\qly_bvmb\\frmbaocaocrystal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C71C90F9-408A-4369-B240-5BCF1E34CCB0}|QLy_BVMB.csproj|solutionrelative:frmbaocaocrystal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmMain.cs",
+              "RelativeDocumentMoniker": "FrmMain.cs",
+              "ToolTip": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmMain.cs",
+              "RelativeToolTip": "FrmMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:40:24.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmXemHoaDon.cs [Design]",
+              "DocumentMoniker": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmXemHoaDon.cs",
+              "RelativeDocumentMoniker": "FrmXemHoaDon.cs",
+              "ToolTip": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmXemHoaDon.cs [Design]",
+              "RelativeToolTip": "FrmXemHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:37:29.456Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmBanVe.cs [Design]",
+              "DocumentMoniker": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmBanVe.cs",
+              "RelativeDocumentMoniker": "FrmBanVe.cs",
+              "ToolTip": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmBanVe.cs [Design]",
+              "RelativeToolTip": "FrmBanVe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:37:26.674Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmBaoCaoGheTrong.cs [Design]",
+              "DocumentMoniker": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmBaoCaoGheTrong.cs",
+              "RelativeDocumentMoniker": "FrmBaoCaoGheTrong.cs",
+              "ToolTip": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmBaoCaoGheTrong.cs [Design]",
+              "RelativeToolTip": "FrmBaoCaoGheTrong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:37:24.762Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmBaoCaoCrystal.cs [Design]",
+              "DocumentMoniker": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmBaoCaoCrystal.cs",
+              "RelativeDocumentMoniker": "FrmBaoCaoCrystal.cs",
+              "ToolTip": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmBaoCaoCrystal.cs [Design]",
+              "RelativeToolTip": "FrmBaoCaoCrystal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:37:05.343Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.Designer.cs",
+              "DocumentMoniker": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmMain.Designer.cs",
+              "RelativeDocumentMoniker": "FrmMain.Designer.cs",
+              "ToolTip": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmMain.Designer.cs",
+              "RelativeToolTip": "FrmMain.Designer.cs",
+              "ViewState": "AgIAAKwCAAAAAAAAAAAAALoCAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:37.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmMain.cs",
+              "RelativeDocumentMoniker": "FrmMain.cs",
+              "ToolTip": "E:\\QLy_BVMB_Shell_Final\\project_improved\\QLy_BVMB\\FrmMain.cs [Design]",
+              "RelativeToolTip": "FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:34.502Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
